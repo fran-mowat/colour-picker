@@ -2,6 +2,8 @@
 # Colour Picker
 A browser-based colour picker that allows users to select colours, view their HEX and RGB values, and copy colour codes to the clipboard.
 
+![Colour Picker user interface](./images/user-interface.png)
+
 ## Features
 - Interactive colour selection using a gradient canvas
 - Hue adjustment using a colour slider
